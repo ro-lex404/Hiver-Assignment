@@ -1,6 +1,6 @@
 # Hiver AI Customer Support Agent & Evaluation Benchmark
 ### Production-Grade Twitter Support Agent, Grounded Historical RAG & Automated Evaluation Harness
-**Hiver SDE Intern Take-Home Assignment (12 LPA | 2027 Batch)**  
+**Hiver SDE Intern Take-Home Assignment**  
 **Target Brand**: `@AmazonHelp` | **Dataset**: Customer Support on Twitter (`thoughtvector/customer-support-on-twitter`)
 
 ---
